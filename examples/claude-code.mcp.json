@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "minepilot": {
+      "command": "python",
+      "args": ["/ABSOLUTE/PATH/TO/minepilot-ai/mcp-server/minepilot_mcp.py"],
+      "env": {
+        "MINEPILOT_URL": "http://127.0.0.1:25590",
+        "MINEPILOT_TOKEN": ""
+      }
+    }
+  }
+}

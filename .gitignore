@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+config.json
+
+# Java / Gradle
+mod/.gradle/
+mod/build/
+mod/run/
+build_tmp/
+*.class
+
+# IDEs / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "minepilot": {
+      "command": "python",
+      "args": ["mcp-server/minepilot_mcp.py"],
+      "env": {
+        "MINEPILOT_URL": "http://127.0.0.1:25590"
+      }
+    }
+  }
+}

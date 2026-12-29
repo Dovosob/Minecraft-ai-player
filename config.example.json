@@ -1,0 +1,9 @@
+{
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "bridge_url": "http://127.0.0.1:25590",
+  "bridge_token": "",
+  "bot_name": "MinePilot",
+  "language": "Match the players' language (English or Russian)",
+  "trigger_words": ["minepilot", "pilot", "бот", "неон"]
+}

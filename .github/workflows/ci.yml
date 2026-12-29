@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  python-and-mcp-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Syntax check all Python modules
+        run: python -m py_compile mcp-server/minepilot_mcp.py agent/minepilot_agent.py cli/minepilot.py scripts/build_jar.py tests/test_minepilot.py
+      - name: Run unit & MCP end-to-end tests
+        run: python -m unittest discover -s tests -v

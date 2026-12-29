@@ -1,0 +1,8 @@
+# Add this section to ~/.codex/config.toml (OpenAI Codex CLI)
+[mcp_servers.minepilot]
+command = "python"
+args = ["/ABSOLUTE/PATH/TO/minepilot-ai/mcp-server/minepilot_mcp.py"]
+
+[mcp_servers.minepilot.env]
+MINEPILOT_URL = "http://127.0.0.1:25590"
+# MINEPILOT_TOKEN = "optional-secret"
